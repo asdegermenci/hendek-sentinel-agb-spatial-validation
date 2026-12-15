@@ -14,7 +14,7 @@ Aboveground biomass (AGB) maps from Sentinel data are often evaluated with rando
 
 ```text
 .
-├── gee/                 # Google Earth Engine scripts (Sentinel-1/2 preprocessing & extraction)
+├── GEE/                 # Google Earth Engine scripts (Sentinel-1/2 preprocessing & extraction)
 ├── python/              # Spatial CV, RF/GBT modeling, error analysis, sensitivity & Kriging scripts
 ├── requirements.txt     # Python dependencies
 ├── CITATION.cff         # Citation metadata
