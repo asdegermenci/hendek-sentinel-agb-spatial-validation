@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for spatial validation and error structure of Sentinel-1/2 aboveground biomass maps in the Hendek Forest Enterprise, Türkiye"
+authors:
+  - family-names: "Değermenci"
+    given-names: "Ahmet Salih"
+    orcid: "https://orcid.org/0000-0002-3866-0878"
+    affiliation: "Düzce University, Faculty of Forestry"
+  - family-names: "Özbayram"
+    given-names: "Ali Kemal"
+    orcid: "https://orcid.org/0000-0002-5922-1751"
+    affiliation: "Düzce University, Faculty of Forestry"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/asdegermenci/hendek-sentinel-agb-spatial-validation"
